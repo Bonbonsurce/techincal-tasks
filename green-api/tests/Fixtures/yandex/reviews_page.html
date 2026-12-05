@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta property="og:title" content="Тестовое Кафе, Москва">
+    <meta property="og:description" content="Рейтинг 4,7 на основе 1234 оценки и 567 отзывов. Уютное место для тестов парсера.">
+    <title>Тестовое Кафе — отзывы</title>
+</head>
+<body>
+<p>Карточка организации Яндекс.Карт. Этот текст нужен, чтобы HTML был длиннее минимального порога парсера и не считался пустым ответом. Повторяем контекст карточки: рейтинг, оценки и отзывы отдаются во встроенном JSON.</p>
+<script type="application/json">{"bootstrap":true,"unused":"padding-block"}</script>
+<script type="application/json">
+{
+    "name": "Тестовое Кафе",
+    "ratingData": {
+        "ratingValue": 4.7,
+        "ratingCount": 1234,
+        "reviewCount": 567
+    },
+    "reviewResults": {
+        "reviews": [
+            {
+                "reviewId": "rev-1",
+                "author": {"name": "Иван П."},
+                "rating": 5,
+                "text": "Отлично",
+                "updatedTime": "2026-05-01T12:00:00+00:00"
+            },
+            {
+                "reviewId": "rev-2",
+                "author": "Мария К.",
+                "rating": 4,
+                "text": "Нормально",
+                "date": "2026-04-12T09:30:00+00:00"
+            },
+            {
+                "reviewId": "rev-3",
+                "authorName": "Алексей",
+                "stars": 3,
+                "text": "Так себе",
+                "timeCreated": "2026-03-20T18:15:00+00:00"
+            }
+        ]
+    }
+}
+</script>
+</body>
+</html>
